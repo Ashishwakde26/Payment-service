@@ -13,7 +13,7 @@ spring:
             provider: auth0
             authorization-grant-type: client_credentials
             client-id: COElk9GHOmWS9L4MAQvscuxA49Cl4mfI
-            client-secret: zTgcKt-3ZgIik7q6SlVnv_abzfTzD91CBmtJq2jIFXDLBcRy4yYD-du3En2rJXWI
+            client-secret: XXXXXXXXXX
             scope: admin:accounts
 
         provider:
